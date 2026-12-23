@@ -28,7 +28,7 @@ I'm a Computer Science postgraduate student specializing in Artificial Intellige
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python, pytorch,tensorflow,sklearn,aws,git,github,linux,vscode,mysql&perline=5" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,aws,git,github,linux,vscode,mysql&perline=5" alt="Technology icons" />
 
 </div>
 
