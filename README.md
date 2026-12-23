@@ -88,25 +88,32 @@ A TF-IDF and classical machine-learning framework for SMS spam detection, with a
 
 ➡️ **Explore my projects:** [M.Tech AI/ML Project Portfolio](https://github.com/kapilnitco-svg/mtech-ai-ml-projects)
 
-## 📊 GitHub Activity & Engineering Progress
+## GitHub Activity
 
 <div align="center">
 
-<!-- Live contribution graph: reflects real public GitHub contributions -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kapilnitco-svg&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+**Contribution calendar**
 
-<!-- Live account statistics and language distribution -->
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kapilnitco-svg&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapilnitco-svg&layout=donut&langs_count=8&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+<img src="https://ghchart.rshah.org/409ba5/kapilnitco-svg" alt="GitHub contribution calendar for kapilnitco-svg" width="100%" />
 
-<!-- Contribution streak and achievement trophies -->
-<img width="75%" src="https://streak-stats.demolab.com?user=kapilnitco-svg&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Current and longest GitHub contribution streak" />
+<a href="https://github.com/kapilnitco-svg?tab=overview&from=2026-01-01&to=2026-12-31">View contribution history on GitHub</a>
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=kapilnitco-svg&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub achievement trophies" />
+<br/><br/>
+
+**Account overview**
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=kapilnitco-svg&show_icons=true&theme=default&hide_border=true&include_all_commits=true" alt="GitHub account statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapilnitco-svg&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Most used programming languages" />
+
+<br/>
+
+**Contribution streak**
+
+<img src="https://streak-stats.demolab.com?user=kapilnitco-svg&theme=default&hide_border=true" alt="GitHub contribution streak" width="70%" />
 
 </div>
 
-> These are live visualizations of publicly available GitHub activity. Streaks, rankings, language percentages and trophies are calculated by the services; they are not manually inflated. Keep pushing meaningful code, documenting experiments and maintaining your projects to grow your real contribution history.
+*Activity visuals are generated from GitHub's public contribution data. They may take a short time to load, and their availability depends on the external visualization services.*
 
 ## 🎓 Education
 
