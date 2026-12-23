@@ -88,16 +88,25 @@ A TF-IDF and classical machine-learning framework for SMS spam detection, with a
 
 ➡️ **Explore my projects:** [M.Tech AI/ML Project Portfolio](https://github.com/kapilnitco-svg/mtech-ai-ml-projects)
 
-## 📈 GitHub Activity
+## 📊 GitHub Activity & Engineering Progress
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kapilnitco-svg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapilnitco-svg&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<!-- Live contribution graph: reflects real public GitHub contributions -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kapilnitco-svg&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=kapilnitco-svg&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<!-- Live account statistics and language distribution -->
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kapilnitco-svg&show_icons=true&include_all_commits=true&count_private=false&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kapilnitco-svg&layout=donut&langs_count=8&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+
+<!-- Contribution streak and achievement trophies -->
+<img width="75%" src="https://streak-stats.demolab.com?user=kapilnitco-svg&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Current and longest GitHub contribution streak" />
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=kapilnitco-svg&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub achievement trophies" />
 
 </div>
+
+> These are live visualizations of publicly available GitHub activity. Streaks, rankings, language percentages and trophies are calculated by the services; they are not manually inflated. Keep pushing meaningful code, documenting experiments and maintaining your projects to grow your real contribution history.
 
 ## 🎓 Education
 
@@ -113,6 +122,19 @@ A TF-IDF and classical machine-learning framework for SMS spam detection, with a
 - Boomi Certified: Associate Integration Developer
 - Boomi Certified: Professional Integration Developer
 - RPA Certified Developer
+
+## 🤝 Open to Opportunities
+
+<div align="center">
+
+**Interested in AI/ML, Python, NLP, Computer Vision, Cloud and Integration opportunities.**
+
+<a href="mailto:kapilnitco@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-Email%20Kapil-success?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me about opportunities" /></a>
+<a href="https://in.linkedin.com/in/kapil-sharma-44786423a"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-blue?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn" /></a>
+
+**Recruiters and engineering teams:** Please explore my pinned repositories for source code, project documentation, experiments and test results. I welcome internship and full-time opportunities.
+
+</div>
 
 ## 🌐 Connect With Me
 
